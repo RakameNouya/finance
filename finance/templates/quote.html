@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Qoute
+{% endblock %}
+
+{% block main %}
+    <form action="/quote" method="post">
+        <div class="mb-3">
+            <input required autocomplete="off" autofocus class="form-control mx-auto w-auto" name="symbol"
+            placeholder="Symbol" type="text" pattern="[A-Za-z]+" title="Please enter letters only.">
+        </div>
+        <button class="btn btn-primary" type="submit">Qoute</button>
+    </form>
+{% endblock %}
